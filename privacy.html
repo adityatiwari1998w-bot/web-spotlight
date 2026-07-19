@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Web Spotlight</title>
+  <meta name="description" content="Privacy policy for the Web Spotlight browser extension. Web Spotlight collects no user data — everything stays local on your device." />
+  <style>
+    :root {
+      --bg: #141824;
+      --card: #1e2230;
+      --text: #e8ebf2;
+      --muted: #9aa0b0;
+      --accent: #7c74f0;
+      --line: rgba(255, 255, 255, 0.08);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 56px 22px 80px; }
+    .brand { display: flex; align-items: center; gap: 14px; margin-bottom: 8px; }
+    .logo {
+      width: 46px; height: 46px; border-radius: 11px; flex: 0 0 auto;
+      background: linear-gradient(160deg, #5850ec 0%, #925ff7 100%);
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 6px 20px rgba(124, 116, 240, 0.35);
+    }
+    .logo svg { width: 26px; height: 26px; }
+    h1 { font-size: 28px; margin: 0; }
+    .eff { color: var(--muted); font-size: 14px; margin: 4px 0 30px; }
+    .lead {
+      background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+      padding: 20px 22px; font-size: 16px; margin-bottom: 34px;
+    }
+    .lead strong { color: #fff; }
+    h2 { font-size: 19px; margin: 34px 0 10px; }
+    p { margin: 10px 0; color: #d7dbe6; }
+    ul { margin: 10px 0; padding-left: 22px; }
+    li { margin: 7px 0; color: #d7dbe6; }
+    a { color: var(--accent); }
+    code {
+      background: rgba(255,255,255,0.08); padding: 1px 6px; border-radius: 5px;
+      font-size: 13px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+    .pill {
+      display: inline-block; background: rgba(124,116,240,0.18); color: #cdd8ff;
+      border-radius: 999px; padding: 3px 12px; font-size: 13px; font-weight: 600; margin-bottom: 22px;
+    }
+    footer { margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="brand">
+      <span class="logo">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round">
+          <circle cx="11" cy="11" r="7"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+      </span>
+      <h1>Privacy Policy</h1>
+    </div>
+    <p class="eff">Web Spotlight browser extension · Effective July 20, 2026</p>
+
+    <div class="pill">🔒 No data collected · Everything stays on your device</div>
+
+    <div class="lead">
+      Web Spotlight is designed to be private by default. This policy explains what the extension
+      accesses, why, and what happens to that information. In short: <strong>the extension does not
+      collect, transmit, sell, or share any of your data. Everything stays on your device.</strong>
+    </div>
+
+    <h2>Summary</h2>
+    <ul>
+      <li>No data is sent to us or to any third-party server.</li>
+      <li>No accounts, no sign-in, no tracking, no analytics.</li>
+      <li>All information the extension uses stays in your browser, on your computer.</li>
+    </ul>
+
+    <h2>What the extension accesses, and why</h2>
+    <p>To provide a unified search across your browser, Web Spotlight accesses the following
+      <strong>locally, on your device only</strong>:</p>
+    <ul>
+      <li><strong>Your saved bookmarks, tags, and notes</strong> — created by you inside the extension and stored locally so they persist between sessions.</li>
+      <li><strong>Your browser bookmarks</strong> — read so they can appear in search results.</li>
+      <li><strong>Your open tabs</strong> — read so you can search them and switch to the one you choose.</li>
+      <li><strong>Your browsing history</strong> — read so recently visited pages appear in search results.</li>
+      <li><strong>The current page</strong> — the extension shows its search overlay on the active page when you press its keyboard shortcut. It does not read, copy, or transmit the page's content.</li>
+      <li><strong>Site icons (favicons)</strong> — loaded from your browser's own local favicon cache. No external requests are made to fetch icons.</li>
+    </ul>
+
+    <h2>How this information is used</h2>
+    <p>This information is used solely to display search results and to open or save pages at your
+      request, in real time, within your browser. It is never transmitted off your device.</p>
+
+    <h2>Data storage</h2>
+    <p>Bookmarks, tags, and notes you create are stored using your browser's local extension storage
+      (<code>chrome.storage.local</code>) on your computer. You can view, filter, and delete them at any
+      time from the extension's options page. Removing the extension deletes this data.</p>
+
+    <h2>Data sharing and selling</h2>
+    <p>We do <strong>not</strong>:</p>
+    <ul>
+      <li>Collect or transmit your data to any server.</li>
+      <li>Sell or transfer your data to third parties.</li>
+      <li>Use your data for advertising, creditworthiness, lending, or any purpose unrelated to the extension's single purpose.</li>
+      <li>Share your data with anyone.</li>
+    </ul>
+
+    <h2>Permissions</h2>
+    <p>The extension requests only the permissions needed for its search-and-save features:
+      <code>storage</code>, <code>bookmarks</code>, <code>tabs</code>, <code>history</code>,
+      <code>activeTab</code>, <code>scripting</code>, <code>favicon</code>, and host access to display
+      its overlay on the pages you visit. Each is used exclusively for the local, on-device
+      functionality described above.</p>
+
+    <h2>Changes to this policy</h2>
+    <p>If the extension's data practices ever change (for example, if optional cloud sync were added in
+      the future), this policy will be updated before that functionality ships, and the change will be
+      reflected on the extension's store listing.</p>
+
+    <h2>Contact</h2>
+    <p>For questions about this privacy policy, contact
+      <a href="mailto:aditya.tiwari1998.s@gmail.com">aditya.tiwari1998.s@gmail.com</a>.</p>
+
+    <footer>© 2026 Web Spotlight. This policy applies to the Web Spotlight browser extension.</footer>
+  </div>
+</body>
+</html>
